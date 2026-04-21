@@ -1,0 +1,43 @@
+# Build directories
+/build/
+/Release/
+/Debug/
+
+# CMake files
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+
+# Visual Studio
+/.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+
+# Compiled objects and libraries
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.lib
+*.a
+*.exe
+
+# Debug and coverage
+*.pdb
+*.ilk
+coverage/
+
+# IDEs
+/.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

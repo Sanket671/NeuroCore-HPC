@@ -1,0 +1,19 @@
+How to Run this Project
+
+1. cd build
+2. run
+
+OR
+
+1. cd build
+2. g++ -O2 -mavx -std=c++17 ../src/*.cpp -I../include -o neuro
+3. neuro.exe
+
+------------------------------------------
+
+run also does same thing as above bcz there is run.bat in build folder
+
+run.bat Code :
+
+g++ -O2 -mavx -std=c++17 ../src/*.cpp -I../include -o neuro
+neuro.exe
